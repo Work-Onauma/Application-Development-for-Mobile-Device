@@ -1,0 +1,17 @@
+<resources>
+    <string name="app_name">Flower Shop App</string>
+    <string name="shop_title">Flower Shop</string>
+    <string name="product_daisy">Beautiful daisy</string>
+    <string name="product_lily">Beautiful lily</string>
+    <string name="product_roses">Beautiful Roses</string>
+    <string name="image_daisy">Beautiful daisy im</string>
+    <string name="image_lily">Beautiful lily im</string>
+    <string name="image_Roses">Beautiful Roses im</string>
+    <string name="order_button">order</string>
+    <string-array name="phone_type">
+        <item>Home</item>
+        <item>Work</item>
+        <item>Mobile</item>
+        <item>Other</item>
+    </string-array>
+</resources>
